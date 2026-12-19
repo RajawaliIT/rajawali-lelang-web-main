@@ -91,6 +91,597 @@ export const properties: Property[] = [
 // Mock Data - PROPERTI LELANG
 export const lelangProperties: PropertiDilelang[] = [
   {
+  id: "RLI_ELP_0456", // <-- PT. PINTAGO BARASAKI GROUP
+  title: "AGUNAN LELANG RUMAH BERGAYA MODERN",
+  isHidden: true,
+  type: "Rumah",
+  location: "Jl. Pertanian II No. 102 B, Kel. Lebak Bulus, Kec. Cilandak, Kota Jakarta Selatan",
+  provinsi: "DKI Jakarta",
+  kota: "Jakarta Selatan",
+  landArea: 954,
+  buildingArea: 467,
+  certificateType: "SHM",
+  description:
+  `- 5 menit dari RS Mayapada Jakarta Selatan
+- 6 menit dari Stasiun MRT Lebak Bulus
+- 8 menit dari Universitas Muhammadiyah JKT
+- 10 menit dari Terminal Pondok Pinang
+- 12 menit dari Pondok Indah Mall`,
+  status: "Lelang Aktif",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=19FZWSzRaZOjupLU0OXVMO9lkL340xPLn"),
+    getDriveImageUrl("https://drive.google.com/open?id=1eD3HkKxssFInxqyRj7VmhGxJk2Gu75Zj"),
+    getDriveImageUrl("https://drive.google.com/open?id=1mXK4M-iSdiB785yZLN03tOUjrJOD2uLb"),
+  ],
+  endPrice: 8000000000,
+    tanggalLelang: "2027-01-20",
+    batasWaktuLelang: "-",
+    jamLelang: "14:20 WIB",
+},
+{
+  id: "RLI_ELP_0455", // <-- PT. WALUKU ENERGI INDONESIA
+  title: "SEGERA LELANG HUNIAN DUA LANTAI STRATEGIS",
+  isHidden: true,
+  type: "Rumah",
+  location: "Jl. Kayu VIII No. 09 RT.003 RW.005, Kel. Kayu Putih, Kec. Pulo Gadung, Kota Jakarta Timur",
+  provinsi: "DKI Jakarta",
+  kota: "Jakarta Timur",
+  landArea: 195,
+  buildingArea: 299.26,
+  certificateType: "SHM",
+  description:
+  `- 4 menit dari RS EMC Pulomas
+- 7 menit dari Arion Mall
+- 7 menit dari Gerbang Tol Cempaka Putih
+- 7 menit dari Stasiun LRT Pulomas
+- 9 menit dari Universitas Negeri Jakarta`,
+  status: "Lelang Segera",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1iXrzVPtx7F07rhhPFmnz2EChA9Z0791M"),
+    getDriveImageUrl("https://drive.google.com/open?id=14z5uQ40ZctI8rrDJCAIrOTaxfhTuNz6k"),
+    getDriveImageUrl("https://drive.google.com/open?id=1x0rEuOA9SfqaxPwMu_AhmVkXyN_gqzwm"),
+  ],
+  endPrice: 3227000000,
+  tanggalLelang: "-",
+  batasWaktuLelang: "-",
+},
+{
+  id: "RLI_ELP_0454", // <-- PT. RUKUN MITRA SEJATI (Kav. 4)
+  title: "SEGERA LELANG BANGUNAN GUDANG STRATEGIS",
+  isHidden: true,
+  type: "Gudang",
+  location: "Komplek Pergudangan Pakis Bizpark Kav. 4, Desa Asrikatorn, Kec. Pakis, Kab. Malang, Provinsi Jawa Timur",
+  provinsi: "Jawa Timur",
+  kota: "Malang",
+  landArea: 338,
+  buildingArea: 228,
+  certificateType: "SHGB",
+  description:
+  `- 2 menit dari Gerbang Tol Pakis
+- 5 menit dari RS Enggal Dangan
+- 7 menit dari Pasar Pakis
+- 12 menit dari Bandara Abdul Rachman Saleh
+- 13 menit dari Araya Golf Club House`,
+  status: "Lelang Segera",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1rycUjDzltRmM5C4uxz7mZ-FIFdItJfDR"),
+    getDriveImageUrl("https://drive.google.com/open?id=1wf6dv_hm2-cfn62d3feYySU3qX7MXSdP"),
+    getDriveImageUrl("https://drive.google.com/open?id=1-HpI6_6543MsEgPu2ZDo0I0WqZgUFPlo"),
+  ],
+  endPrice: 3039000000,
+  tanggalLelang: "-",
+  batasWaktuLelang: "-",
+},
+{
+  id: "RLI_ELP_0453", // <-- PT. RUKUN MITRA SEJATI (Kav. 8)
+  title: "SEGERA LELANG GUDANG DUA LANTAI",
+  isHidden: true,
+  type: "Gudang",
+  location: "Komplek Pergudangan Pakis Bizpark Kav. 8, Desa Asrikaton, Kec. Pakis, Kab. Malang, Provinsi Jawa Timur",
+  provinsi: "Jawa Timur",
+  kota: "Malang",
+  landArea: 372,
+  buildingArea: 288,
+  certificateType: "SHGB",
+  description:
+  `- 2 menit dari Gerbang Tol Pakis
+- 5 menit dari RS Enggal Dangan
+- 7 menit dari Pasar Pakis
+- 12 menit dari Bandara Abdul Rachman Saleh
+- 13 menit dari Araya Golf Club House`,
+  status: "Lelang Segera",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=11E4OjlCZJsY48Qt6FIP7L-kx9CEYjJeD"),
+    getDriveImageUrl("https://drive.google.com/open?id=11C3_VbBAcIPzgoQ6M7CJl_-Aq14dp-B3"),
+    getDriveImageUrl("https://drive.google.com/open?id=1yhxxuIg7bZBwJDDJ4xuxDZSafljAupJq"),
+    getDriveImageUrl("https://drive.google.com/open?id=10U4tRtpOevTxKrgXvkgrfCeR8gyfL4iZ"),
+    getDriveImageUrl("https://drive.google.com/open?id=1PjMq0lSeL8U8zp1GPeaqB4kd1HFjzYos"),
+  ],
+  endPrice: 3001800000,
+  tanggalLelang: "-",
+  batasWaktuLelang: "-",
+},
+{
+  id: "RLI_ELP_0452", // <-- ADE PRAYOGA, SH
+  title: "AGUNAN LELANG RUKO 4 LANTAI",
+  isHidden: true,
+  type: "Ruko",
+  location: "Jl. Kayu VIII No. 09 RT.003 RW.005, Kel. Kayu Putih, Kec. Pulo Gadung, Kota Jakarta Timur",
+  provinsi: "DKI Jakarta",
+  kota: "Jakarta Timur",
+  landArea: 108,
+  buildingArea: 230,
+  certificateType: "SHGB",
+  description:
+  `- 7 menit dari Stasiun Pasar Minggu Baru
+- 11 menit dari RS Siloam Mampang
+- 13 menit dari Stasiun Duren Kalibata
+- 14 menit dari Plaza Kalibata
+- 16 menit dari Kalibata City`,
+  status: "Lelang Aktif",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1A4U3m6N4cTL9b4N1XdtWeTfi8GBdjovn"),
+    getDriveImageUrl("https://drive.google.com/open?id=1k-ZTlnT-gwa-6gVlTkdswpH8GsKMf93O"),
+    getDriveImageUrl("https://drive.google.com/open?id=1RqdM-3bzdqSgiOMioLtRFhmQdeVGO9sG"),
+  ],
+  endPrice: 3000000000,
+    tanggalLelang: "2027-01-20",
+    batasWaktuLelang: "-",
+    jamLelang: "13:35 WIB",
+},
+{
+  id: "RLI_ELP_0452", // <-- PT. RUKUN MITRA SEJATI (Kav. 6)
+  title: "SEGERA LELANG GUDANG SERBAGUNA",
+  isHidden: true,
+  type: "Gudang",
+  location: "Komplek Pergudangan Pakis Bizpark Kav. 6, Desa Asrikaton, Kec. Pakis, Kab. Malang, Provinsi Jawa Timur",
+  provinsi: "Jawa Timur",
+  kota: "Malang",
+  landArea: 340,
+  buildingArea: 288,
+  certificateType: "SHGB",
+  description:
+  `- 2 menit dari Gerbang Tol Pakis
+- 5 menit dari RS Enggal Dangan
+- 7 menit dari Pasar Pakis
+- 12 menit dari Bandara Abdul Rachman Saleh
+- 13 menit dari Araya Golf Club House`,
+  status: "Lelang Segera",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1Gyk3zzXpOZkplPKq7xcwdd8aJSRgwcEP"),
+    getDriveImageUrl("https://drive.google.com/open?id=1CVJrZ1Cc4w4tDl5UuMf1PnR1cP5V8_GD"),
+    getDriveImageUrl("https://drive.google.com/open?id=1AL_fXDd36VBgPDziVU640STt1rtBghEv"),
+  ],
+  endPrice: 2874400000,
+  tanggalLelang: "-",
+  batasWaktuLelang: "-",
+},
+{
+  id: "RLI_ELP_0451", // <-- PT. RUKUN MITRA SEJATI (Kav. 3)
+  title: "SEGERA LELANG GUDANG PENYIMPANAN",
+  isHidden: true,
+  type: "Gudang",
+  location: "Komplek Pergudangan Pakis Bizpark Kav. 3, Desa Asrikatorn, Kec. Pakis, Kab. Malang, Provinsi Jawa Timur",
+  provinsi: "Jawa Timur",
+  kota: "Malang",
+  landArea: 338,
+  buildingArea: 288,
+  certificateType: "SHGB",
+  description:
+  `- 2 menit dari Gerbang Tol Pakis
+- 5 menit dari RS Enggal Dangan
+- 7 menit dari Pasar Pakis
+- 12 menit dari Bandara Abdul Rachman Saleh
+- 13 menit dari Araya Golf Club House`,
+  status: "Lelang Segera",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1t8PlN4e4ga89jP7BW38Pz40CJMAnVn9H"),
+    getDriveImageUrl("https://drive.google.com/open?id=1GwkGzVIJWuleA96_Ew0XV9Zwpm9wgFUn"),
+    getDriveImageUrl("https://drive.google.com/open?id=1HxKaE89B947y4WgMRAU0sbEbxw2FJr8G"),
+    getDriveImageUrl("https://drive.google.com/open?id=1Ga0pQYIr5fn9mmeGhNUtSRjMsfa1zNz5"),
+  ],
+  endPrice: 2865400000,
+  tanggalLelang: "-",
+  batasWaktuLelang: "-",
+},
+{
+  id: "RLI_ELP_0450", // <-- PT. RUKUN MITRA SEJATI (Kav. 5)
+  title: "SEGERA LELANG GUDANG STRATEGIS",
+  isHidden: true,
+  type: "Gudang",
+  location: "Komplek Pergudangan Pakis Bizpark Kav. 5, Desa Asrikaton, Kec. Pakis, Kab. Malang, Provinsi Jawa Timur",
+  provinsi: "Jawa Timur",
+  kota: "Malang",
+  landArea: 340,
+  buildingArea: 288,
+  certificateType: "SHGB",
+  description:
+  `- 2 menit dari Gerbang Tol Pakis
+- 5 menit dari RS Enggal Dangan
+- 7 menit dari Pasar Pakis
+- 12 menit dari Bandara Abdul Rachman Saleh
+- 13 menit dari Araya Golf Club House`,
+  status: "Lelang Segera",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1iNMyi8hXmx62eryl8BuVcALRj-ampgFF"),
+    getDriveImageUrl("https://drive.google.com/open?id=1eEBJ3JMGWQ0DhGeoIJ5lQ0oQM5IgiZ2Y"),
+    getDriveImageUrl("https://drive.google.com/open?id=11SO0__z5Upp4YCTBZUwwzIxfaF575eii"),
+  ],
+  endPrice: 2843800000,
+  tanggalLelang: "-",
+  batasWaktuLelang: "-",
+},
+{
+  id: "RLI_ELP_0449", // <-- PT. RUKUN MITRA SEJATI (Kav. 7)
+  title: "SEGERA LELANG GUDANG KOMERSIAL",
+  isHidden: true,
+  type: "Gudang",
+  location: "Komplek Pergudangan Pakis Bizpark Kav. 7, Desa Asrikaton, Kec. Pakis, Kab. Malang, Provinsi Jawa Timur",
+  provinsi: "Jawa Timur",
+  kota: "Malang",
+  landArea: 340,
+  buildingArea: 288,
+  certificateType: "SHGB",
+  description:
+  `- 2 menit dari Gerbang Tol Pakis
+- 5 menit dari RS Enggal Dangan
+- 7 menit dari Pasar Pakis
+- 12 menit dari Bandara Abdul Rachman Saleh
+- 13 menit dari Araya Golf Club House`,
+  status: "Lelang Segera",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=10xuSelcAwGf1MK_J3AYS3SiCZvtlsbbl"),
+    getDriveImageUrl("https://drive.google.com/open?id=1NwjUErWEcp3SpP4MFLQHjli_yfM4sG0V"),
+    getDriveImageUrl("https://drive.google.com/open?id=1N0ZnjjpOcfQpL7Q5UticfBBjnejvuYBJ"),
+  ],
+  endPrice: 2809880000,
+  tanggalLelang: "-",
+  batasWaktuLelang: "-",
+},
+{
+  id: "RLI_ELP_0448", // <-- KAHARUDIN
+  title: "AGUNAN LELANG TANAH HAMPARAN LUAS",
+  isHidden: true,
+  type: "Tanah",
+  location: "Jl. Raya Sambogunung-Dukun, Desa Sambogunung, Kec. Dukun, Kab. Gresik, Provinsi Jawa Timur",
+  provinsi: "Jawa Timur",
+  kota: "Gresik",
+  landArea: 3738,
+  buildingArea: 0,
+  certificateType: "SHM",
+  description:
+  `- 7 menit dari Pasar Dukun
+- 7 menit dari Universitas Sunan Gresik
+- 14 menit dari Alun-alun Sidayu
+- 15 menit dari Wisata Alam Gosari
+- 22 menit dari Pantai Delegan`,
+  status: "Lelang Aktif",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1_IjzOaIm6t9JrSXPubjAYLFZxKKNXO03"),
+    getDriveImageUrl("https://drive.google.com/open?id=1r1rCqOCx6IVRFC5MK5JLmdaV73JT-XKL"),
+    getDriveImageUrl("https://drive.google.com/open?id=1sy7pT8plOHxMClcK7a85ZXy77XtOWBpt"),
+    getDriveImageUrl("https://drive.google.com/open?id=16yNWvcwv3Jthh-N2q0HdeeAaMBwsU9k7"),
+    getDriveImageUrl("https://drive.google.com/open?id=13W_0cGz2nNAqMYFqYymPdD_DvAFouTgO"),
+    getDriveImageUrl("https://drive.google.com/open?id=15Qh4zsohfCZEOH_UzDqjQLJ5BE4Q54ps"),
+    getDriveImageUrl("https://drive.google.com/open?id=1NfIbsAAcRgahpARRui9f07-S3Sr8zAfV"),
+    getDriveImageUrl("https://drive.google.com/open?id=1eDXAHftvQqOpuggwxK30nzFfp7bz_9if"),
+  ],
+  endPrice: 2364000000,
+    tanggalLelang: "2027-01-14",
+    batasWaktuLelang: "-",
+    jamLelang: "13:00 WIB",
+},
+{
+  id: "RLI_ELP_0447", // <-- DODY WIDODO (Kontrakan 6 Pintu & 2 Kios)
+  title: "SEGERA LELANG KONTRAKAN 6 PINTU & 2 KIOS",
+  isHidden: true,
+  type: "Rumah",
+  location: "Jl. Swasembada Barat XVII No. 46 RT. 004 RW. 003, Kel. Kebon Bawang, Kec. Tanjung Priok, Kota Jakarta Utara, Provinsi DKI Jakarta",
+  provinsi: "DKI Jakarta",
+  kota: "Jakarta Utara",
+  landArea: 223,
+  buildingArea: 272,
+  certificateType: "SHM",
+  description:
+  `- 4 menit dari RSUD Tanjung Priok
+- 6 menit dari Gerbang Tol Kebon Bawang
+- 11 menit dari Mall Artha Gading
+- 12 menit dari Pasar Ular
+- 17 menit dari Global Jaya School`,
+  status: "Lelang Segera",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1M6cpd_J7kCLovxdh2JybHooT9d4LQ8PL"),
+    getDriveImageUrl("https://drive.google.com/open?id=1wHGP1QqycBYN0Q8vYHHkvFWjpUnd7WEW"),
+    getDriveImageUrl("https://drive.google.com/open?id=1vLQzP42q8sq0om1y9OcOSkSvLS3sczY0"),
+    getDriveImageUrl("https://drive.google.com/open?id=1wHJOk0yYSIDXJo5LJgZPzNKWZP4gqo_8"),
+    getDriveImageUrl("https://drive.google.com/open?id=1iCm2BWrbeAoAyFZXCuI_oHoDke3klLGA"),
+    getDriveImageUrl("https://drive.google.com/open?id=112WbJbA-tjGFXVlLD1SbjzeLVvXeAuGg"),
+    getDriveImageUrl("https://drive.google.com/open?id=1-1oDoZRlzjXliyrNCXbr-mVACjwfYuCf"),
+    getDriveImageUrl("https://drive.google.com/open?id=1gd0SplWR_gG0f-SO-ibwTZoXUXSHteiV"),
+    getDriveImageUrl("https://drive.google.com/open?id=1Qb-jpiRR-MwgullZpGi0mdD_A1975VKw"),
+  ],
+  endPrice: 1478500000,
+  tanggalLelang: "-",
+  batasWaktuLelang: "-",
+},
+{
+  id: "RLI_ELP_0446", // <-- DODY WIDODO (Tanah Kosong)
+  title: "SEGERA LELANG TANAH KOSONG",
+  isHidden: true,
+  type: "Tanah",
+  location: "Jl. Bumi Daya X, No. 2, RT/RW. 001/02, Kel. Cinere, Kec. Cinere, Kota Depok, Provinsi Jawa Barat",
+  provinsi: "Jawa Barat",
+  kota: "Depok",
+  landArea: 483,
+  buildingArea: 0,
+  certificateType: "SHM",
+  description:
+  `- 4 menit dari Pasar Segar Cinere
+- 4 menit dari Living Plaza Cinere
+- 5 menit dari Gerbang Tol Brigif, Tol Depok-Antasari
+- 7 menit dari Rumah Sakit Puri Cinere
+- 8 menit dari SMAN 97 Jakarta`,
+  status: "Lelang Segera",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1fEIkGWM-nimzial3g4u8VZlSnxU0Yvho"),
+    getDriveImageUrl("https://drive.google.com/open?id=1mXK9vF-c1T_kWZ0qEef6SZH7ZM0wkO65"),
+    getDriveImageUrl("https://drive.google.com/open?id=1RWaMBHOpmRhCIAS_xHEYARVz_4e7Hcro"),
+  ],
+  endPrice: 1200000000,
+  tanggalLelang: "-",
+  batasWaktuLelang: "-",
+},
+{
+  id: "RLI_ELP_0445", // <-- PT. RUKUN MITRA SEJATI (Hunian Strategis)
+  title: "SEGERA LELANG HUNIAN STRATEGIS",
+  isHidden: true,
+  type: "Rumah",
+  location: "Jl. Brigjen Katamso, Kel. Gedog, Kec. Sananwetan, Kota Blitar, Provinsi Jawa Timur",
+  provinsi: "Jawa Timur",
+  kota: "Blitar",
+  landArea: 162,
+  buildingArea: 280,
+  certificateType: "SHM",
+  description:
+  `- 2 menit dari Blitar Park
+- 5 menit dari Hotel Santika Blitar
+- 6 menit dari RSUD Mardi Waluyo Kota Blitar
+- 8 menit dari Alun-alun Kota Blitar
+- 10 menit dari Stasiun Blitar`,
+  status: "Lelang Segera",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1iVxR_4w7orz4LlHA3DETUeUH61nn3RyG"),
+    getDriveImageUrl("https://drive.google.com/open?id=1pl9K7W7dQsJctTZp9hB1RaJYFHDrFcXf"),
+    getDriveImageUrl("https://drive.google.com/open?id=1HfuGAM_4vv2nTUm7Pu4ltDpTMoX-0qDP"),
+    getDriveImageUrl("https://drive.google.com/open?id=1eOLXhPqRG6RsZyaISleqjkj1JocZIBVF"),
+    getDriveImageUrl("https://drive.google.com/open?id=124XBCFcpRlLvCE6M4r1KfRIi20YHafme"),
+    getDriveImageUrl("https://drive.google.com/open?id=1iWSfayxADe6yR2sekTVpjugOgNzW_d4-"),
+  ],
+  endPrice: 1072980000,
+  tanggalLelang: "-",
+  batasWaktuLelang: "-",
+},
+{
+  id: "RLI_ELP_0444", // <-- RICKY PANDEPOTAN PANJAITAN
+  title: "SEGERA LELANG RUMAH DUA LANTAI STRATEGIS",
+  isHidden: true,
+  type: "Rumah",
+  location: "Jl. Bintara IV No. 61 RT 006 RW 001, Kel. Bintara, Kec. Bekasi Barat, Kota Bekasi, Prov. Jawa Barat",
+  provinsi: "Jawa Barat",
+  kota: "Bekasi",
+  landArea: 146,
+  buildingArea: 120,
+  certificateType: "SHM",
+  description:
+  `- 6 menit dari RS Islam Jakarta
+- 10 menit dari Terminal Pulo Gebang
+- 12 menit dari Stasiun Cakung
+- 12 menit dari Plaza Buaran
+- 12 menit dari Universitas Gunadarma (Kampus J5)`,
+  status: "Lelang Segera",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1vgKksHi5jPnftNwE_uY7LPWvV5bQ722d"),
+    getDriveImageUrl("https://drive.google.com/open?id=1f_t7WrkGjxc8sPSRIjZGWJU0bTjsPSOW"),
+    getDriveImageUrl("https://drive.google.com/open?id=19BLgQjXNON4JUc1mNVrlA6ha-nEg4iWm"),
+  ],
+  endPrice: 997000000,
+  tanggalLelang: "-",
+  batasWaktuLelang: "-",
+},
+{
+  id: "RLI_ELP_0443", // <-- PT. JATI PEMENANG SAMPURNO
+  title: "AGUNAN LELANG HUNIAN ASRI",
+  isHidden: true,
+  type: "Rumah",
+  location: "Komplek Permata Pamulang Blok G-25 No. 1, Kel. Bakti Jaya, Kec. Setu, Kota Tangerang Selatan",
+  provinsi: "Banten",
+  kota: "Tangerang Selatan",
+  landArea: 270,
+  buildingArea: 57,
+  certificateType: "SHM",
+  description:
+  `- 8 menit dari Paradise Walk Serpong
+- 8 menit dari RS Permata Pamulang
+- 10 menit dari Universitas Pamulang
+- 11 menit dari SD Islam Al Azhar 15 Pamulang
+- 19 menit dari Gerbang Tol Pamulang`,
+  status: "Lelang Aktif",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1YeDeZRnIeQ5bM-v6PiiJTwG8MuvoaVWD"),
+    getDriveImageUrl("https://drive.google.com/open?id=1tK9F_-FfUVLBlDRookIXWXlm9lIAJBSI"),
+    getDriveImageUrl("https://drive.google.com/open?id=165GZkf3Wb37h4dUDuniIVbN7uKl85giF"),
+  ],
+  endPrice: 950000000,
+    tanggalLelang: "2027-01-12",
+    batasWaktuLelang: "-",
+    jamLelang: "11:15 WIB",
+},
+{
+  id: "RLI_ELP_0442", // <-- PT. RUKUN MITRA SEJATI (Rumah & Tempat Usaha)
+  title: "SEGERA LELANG RUMAH & TEMPAT USAHA STRATEGIS",
+  isHidden: true,
+  type: "Rumah",
+  location: "Jl. Kenari, Kel. Plosokerep, Kec. Sananwetan, Kota Blitar, Provinsi Jawa Timur",
+  provinsi: "Jawa Timur",
+  kota: "Blitar",
+  landArea: 186,
+  buildingArea: 250,
+  certificateType: "SHM",
+  description:
+  `- 1 menit dari Terminal Tipe A Patria Kota Blitar
+- 8 menit dari Stasiun Blitar
+- 8 menit dari Alun-alun Kota Blitar
+- 8 menit dari RSUD Mardi Waluyo Kota Blitar
+- 8 menit dari Pasar Kademangan`,
+  status: "Lelang Segera",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1qsyI_czLrBeiZxNCfzQdeNM8QrZP3Duj"),
+    getDriveImageUrl("https://drive.google.com/open?id=1geo5pmxOv2SrHujvupNXbkoIge7L0x7q"),
+  ],
+  endPrice: 836400000,
+  tanggalLelang: "-",
+  batasWaktuLelang: "-",
+},
+{
+  id: "RLI_ELP_0441", // <-- RISKY ANANDHITIO
+  title: "AGUNAN LELANG RUMAH CLUSTER DI PUSAT KOTA",
+  isHidden: true,
+  type: "Rumah",
+  location: "Cluster Amala Villasa Blok B No. 03, Kel. Sawah, Kec. Ciputat, Kota Tangerang Selatan",
+  provinsi: "Banten",
+  kota: "Tangerang Selatan",
+  landArea: 65,
+  buildingArea: 72,
+  certificateType: "SHM",
+  description:
+  `- 5 menit dari Stasiun Jurangmangu
+- 8 menit dari Gerbang Tol Pondok Aren 1
+- 10 menit dari Bintaro Jaya Xchange
+- 10 menit dari RS Premier Bintaro
+- 17 menit dari Global Jaya School`,
+  status: "Lelang Aktif",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1IByMlORrFwtLktYSldmPjRn9VLC94kS4"),
+    getDriveImageUrl("https://drive.google.com/open?id=1XnOT7UwsqaR_8f0hHBW-j4vAcpRNZNwj"),
+    getDriveImageUrl("https://drive.google.com/open?id=1BRoqc-94yNPXch7CzkFI--CSB-iOE37O"),
+  ],
+  endPrice: 805310000,
+  tanggalLelang: "2027-01-20",
+  batasWaktuLelang: "-",
+  jamLelang: "11:00 WIB",
+},
+{
+  id: "RLI_ELP_0440", // <-- RINALDY ARIFIN SIREGAR
+  title: "SEGERA LELANG RUMAH TINGGAL STRATEGIS",
+  isHidden: true,
+  type: "Rumah",
+  location: "Perum Bumi Serpong Residence Blok D No. 51 Type Clarita, Kel. Pondok Benda, Kec. Pamulang, Kota Tangerang Selatan",
+  provinsi: "Banten",
+  kota: "Tangerang Selatan",
+  landArea: 96,
+  buildingArea: 31,
+  certificateType: "SHM",
+  description:
+  `- 5 menit dari Pamulang Square
+- 7 menit dari SMAN 3 Kota Tangsel
+- 8 menit dari Universitas Pamulang 2
+- 10 menit dari RS Hermina Serpong
+- 21 menit dari Gerbang Tol Pamulang`,
+  status: "Lelang Segera",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=11rvMvZp2YwkPzFYGo57pufNEjNJ0Z6rX"),
+    getDriveImageUrl("https://drive.google.com/open?id=1YFjj2AkGR_QSvoH-Y757V4d3XH9A-Ojg"),
+    getDriveImageUrl("https://drive.google.com/open?id=11eVxJmnOYyD91KeC3iGz68g6EMEcGmTi"),
+  ],
+  endPrice: 528500000,
+  tanggalLelang: "-",
+  batasWaktuLelang: "-",
+},
+{
+  id: "RLI_ELP_0439", // <-- ISMI JAYANTI
+  title: "SEGERA LELANG RUMAH TINGGAL",
+  isHidden: true,
+  type: "Rumah",
+  location: "Jl. Ikan Dorang R-IV/02 RT.019 RW.004, Kel. Blurukidul, Kec. Sidoarjo, Kab. Sidoarjo",
+  provinsi: "Jawa Timur",
+  kota: "Sidoarjo",
+  landArea: 96,
+  buildingArea: 96,
+  certificateType: "SHGB",
+  description:
+  `- 6 menit dari Fave Hotel Sidoarjo
+- 8 menit dari Alun-alun Kab. Sidoarjo
+- 12 menit dari Lippo Plaza Sidoarjo
+- 12 menit dari RS Delta Surya
+- 31 menit dari Gerbang Tol Sidoarjo`,
+  status: "Lelang Segera",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1VAEbfqUbYHBFautmkFBJTvTiCJJ3p67Z"),
+    getDriveImageUrl("https://drive.google.com/open?id=1VbugjJs9ROC5Z5SMYpsFjVVR7uBLHG7p"),
+    getDriveImageUrl("https://drive.google.com/open?id=1CR-mzKdCf2WSHbqo2vc9KM1VpGst8R2J"),
+    getDriveImageUrl("https://drive.google.com/open?id=1kG7od0nCxTdhrA9P7NZyyFEyqymKrUsV"),
+    getDriveImageUrl("https://drive.google.com/open?id=1PQp_PeQAmsRgnExRaHhEJolpyxj5RCJq"),
+  ],
+  endPrice: 458000000,
+  tanggalLelang: "-",
+  batasWaktuLelang: "-",
+},
+{
+  id: "RLI_ELP_0438", // <-- SUJADI
+  title: "SEGERA LELANG BANGUNAN RUMAH TINGGAL",
+  isHidden: true,
+  type: "Rumah",
+  location: "Bluru Permai Blok FP.18, Kel. Bluru Kidul, Kec. Sidoarjo, Kab. Sidoarjo",
+  provinsi: "Jawa Timur",
+  kota: "Sidoarjo",
+  landArea: 72,
+  buildingArea: 139,
+  certificateType: "SHGB",
+  description:
+  `- 9 menit dari Fave Hotel Sidoarjo
+- 9 menit dari Alun-alun Kab. Sidoarjo
+- 13 menit dari Stasiun Sidoarjo
+- 14 menit dari RS Delta Surya
+- 14 menit dari Lippo Plaza Sidoarjo`,
+  status: "Lelang Segera",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1KEU-ffuoBkmAINVa8Zdv3H8DJtcsqQU7"),
+    getDriveImageUrl("https://drive.google.com/open?id=1nNfCkhoR2H2zCHZe_I4xUE3_pJiXTtzg"),
+    getDriveImageUrl("https://drive.google.com/open?id=15JElg_nVnWcBP5xjJnDAHYqRqpKvRrVu"),
+  ],
+  endPrice: 434000000,
+  tanggalLelang: "-",
+  batasWaktuLelang: "-",
+},
+{
+  id: "RLI_ELP_0437", // <-- SYAMSUDIN
+  title: "AGUNAN LELANG RUMAH MURAH DUA LANTAI",
+  isHidden: true,
+  type: "Rumah",
+  location: "Perum Pepabri Bumi Pratama, Jalan Arjuna Blok P No. 2, Desa Bojong, Kec. Karangtengah, Kab. Cianjur, Provinsi Jawa Barat",
+  provinsi: "Jawa Barat",
+  kota: "Cianjur",
+  landArea: 96,
+  buildingArea: 87,
+  certificateType: "SHM",
+  description:
+  `- 6 menit dari Terminal Rawabango
+- 9 menit dari Ramayana Cianjur
+- 10 menit dari SMK Taruna Bhakti
+- 12 menit dari RSUD Cianjur Kelas B
+- 14 menit dari Alun-alun Cibalagung`,
+  status: "Lelang Aktif",
+  image: [
+    getDriveImageUrl("https://drive.google.com/open?id=1d4hZ0sK3UA_BlkPP0tOUNPCpg4h2MJS6"),
+    getDriveImageUrl("https://drive.google.com/open?id=1IsROOH7jeBGNWpF7RTPYzM-I_V_xZOKF"),
+    getDriveImageUrl("https://drive.google.com/open?id=13lUku_dkQgByWo7Bw_pjzRvdj-IKySQn"),
+  ],
+  endPrice: 167382480,
+    tanggalLelang: "2027-02-01",
+    batasWaktuLelang: "-",
+    jamLelang: "09:30 WIB",
+},
+  {
   id: "RLI_ELP_0436", // <-- PT. MAKMUR ARTHA CEMERLANG (Pabrik, Gudang & Kantor)
   title: "SEGERA LELANG PABRIK, GUDANG & KANTOR",
   isHidden: true,
@@ -236,7 +827,7 @@ export const lelangProperties: PropertiDilelang[] = [
 },
 {
   id: "RLI_ELP_0431", // <-- PT. MAKMUR ARTHA CEMERLANG (Unit Ruko 4 Lantai)
-  title: "SEGERA LELANG UNIT RUKO 4 LANTAI",
+  title: "AGUNAN LELANG UNIT RUKO 4 LANTAI",
   isHidden: true,
   type: "Ruko",
   location: "Jalan Pantai Indah Barat Komplek Toho Blok B No. 26, Kel. Kapuk Muara, Kec. Penjaringan, Kota Jakarta Utara",
@@ -251,19 +842,20 @@ export const lelangProperties: PropertiDilelang[] = [
 - 11 menit dari RSUD Cengkareng
 - 11 menit dari Gerbang Tol Kamal 1
 - 15 menit dari Garden House PIK`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=1MGK8IMi8g-7XuXPUTAOpDq2rc0ePuhT3"),
     getDriveImageUrl("https://drive.google.com/open?id=13N8kMXe8XkXA7ZrN-RQd_IYD_Glx19DG"),
     getDriveImageUrl("https://drive.google.com/open?id=1KvskZmpgnLJzwz1V40-kiPFF_KrvpFx4"),
   ],
   endPrice: 2912614000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-01-20",
+    batasWaktuLelang: "-",
+    jamLelang: "13:50 WIB",
 },
 {
   id: "RLI_ELP_0430", // <-- PT. BKP MITRA SINERGI (Villa Kawasan Wisata)
-  title: "SEGERA LELANG VILLA KAWASAN WISATA",
+  title: "AGUNAN LELANG VILLA KAWASAN WISATA",
   isHidden: true,
   type: "Rumah",
   location: "Jl. Raya Puncak Kp.Cibogo 2, RT 003 RW 005, Kelurahan Cipayung, Kec. Megamendung, Kabupaten Bogor, Provinsi Jawa Barat",
@@ -278,7 +870,7 @@ export const lelangProperties: PropertiDilelang[] = [
 - 10 menit dari Cimory Riverside
 - 11 menit dari RS Ciawi
 - 16 menit dari Gerbang Tol Ciawi Selatan`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=1BMMrF4EOCEZIrYZcFJvV7aIj6g8C2ZgA"),
     getDriveImageUrl("https://drive.google.com/open?id=1z99cW-x8Q3SXUKiUMeCnYCM0rtzDdY7O"),
@@ -288,12 +880,13 @@ export const lelangProperties: PropertiDilelang[] = [
     getDriveImageUrl("https://drive.google.com/open?id=1otdagMW4a4vcxXcu4kgmqz65TYPvExYC"),
   ],
   endPrice: 2700000000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-02-03",
+    batasWaktuLelang: "-",
+    jamLelang: "09:30 WIB",
 },
 {
   id: "RLI_ELP_0429", // <-- DENNY SETIABUDI W
-  title: "SEGERA LELANG HUNIAN 1 LANTAI STRATEGIS",
+  title: "AGUNAN LELANG HUNIAN 1 LANTAI STRATEGIS",
   isHidden: true,
   type: "Rumah",
   location: "Komplek Perumahan Pondok Rosan, Jalan Raya Pondok Rosan No. 16, Kel. Babatan, Kec. Wiyung (dh. Kec. Karangpilang), Kota Surabaya",
@@ -308,18 +901,19 @@ export const lelangProperties: PropertiDilelang[] = [
 - 8 menit dari Gerbang Tol Gunung Sari 2
 - 10 menit dari Pakuwon Mall Surabaya
 - 21 menit dari Universitas Ciputra Surabaya`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=1e9zDjbUXhZeABiFgJcAAMSXIOB8O8zUE"),
     getDriveImageUrl("https://drive.google.com/open?id=1EPtvPL0yy47RMHqmnYfAGR3bieiDYpgx"),
   ],
   endPrice: 2553000000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-01-13",
+    batasWaktuLelang: "-",
+    jamLelang: "10:30 WIB",
 },
 {
   id: "RLI_ELP_0428", // <-- PT. BAKTI KARSA PUTRA (Rumah Tiga Lantai)
-  title: "SEGERA LELANG RUMAH TIGA LANTAI",
+  title: "AGUNAN LELANG RUMAH TIGA LANTAI",
   isHidden: true,
   type: "Rumah",
   location: "Jl. Kesehatan Bawah (dh. Gang H. Salim) No. 104, RT 008 RW 006, Kel. Bintaro, Kec. Pesanggrahan, Kota Jakarta Selatan",
@@ -334,7 +928,7 @@ export const lelangProperties: PropertiDilelang[] = [
 - 7 menit dari Bintaro Plaza
 - 9 menit dari Stasiun Pondok Ranji
 - 14 menit dari Pondok Indah Mall`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=1C8ctmyesHaokis3IW4Un4eTXtdeAolBY"),
     getDriveImageUrl("https://drive.google.com/open?id=1N0sDUZ0ij7w3jlOKJU7338bc8e2JwXU6"),
@@ -345,8 +939,9 @@ export const lelangProperties: PropertiDilelang[] = [
     getDriveImageUrl("https://drive.google.com/open?id=1YuHxr3hFiN99KhLeLVcX7Pd4MqAmL-_2"),
   ],
   endPrice: 2514000000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-01-27",
+    batasWaktuLelang: "-",
+    jamLelang: "10:15 WIB",
 },
 {
   id: "RLI_ELP_0427", // <-- PT. BAKTI KARSA PUTRA (Hunian Tiga Lantai)
@@ -406,7 +1001,7 @@ export const lelangProperties: PropertiDilelang[] = [
 },
 {
   id: "RLI_ELP_0425", // <-- SUGIHARTO (Gudang & Rumah Tinggal)
-  title: "SEGERA LELANG GUDANG & RUMAH TINGGAL",
+  title: "AGUNAN LELANG GUDANG & RUMAH TINGGAL",
   isHidden: true,
   type: "Gudang",
   location: "Jl. Jawa RT.001 RW.007, Kel. Jombatan, Kec. Jombang, Kab. Jombang, Prov. Jawa Timur",
@@ -421,7 +1016,7 @@ export const lelangProperties: PropertiDilelang[] = [
 - 6 menit dari Alun-Alun Jombang
 - 8 menit dari Puskesmas Jabon Jombang
 - 11 menit dari Pasar Peterongan Jombang`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=1BDSYMhVdw2HyPMJwiw9tjmHMXBs4Kv_J"),
     getDriveImageUrl("https://drive.google.com/open?id=1JEc9LjWBFjR5AoJcOUr1sn_CyOYboEjP"),
@@ -435,8 +1030,9 @@ export const lelangProperties: PropertiDilelang[] = [
     getDriveImageUrl("https://drive.google.com/open?id=1hoJLIVs6s0VBHRIJGjZFPFA8sspaw430"),
   ],
   endPrice: 2050000000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-04-01",
+    batasWaktuLelang: "-",
+    jamLelang: "10:00 WIB",
 },
 {
   id: "RLI_ELP_0424", // <-- PT. INOVASI EKOLOGI INTERNASIONAL (Tanah Sawah)
@@ -523,7 +1119,7 @@ export const lelangProperties: PropertiDilelang[] = [
 },
 {
   id: "RLI_ELP_0421", // <-- CV. PUTRA TUNGGAL GALAXY
-  title: "SEGERA LELANG TANAH KAVLING",
+  title: "AGUNAN LELANG TANAH KAVLING",
   isHidden: true,
   type: "Tanah",
   location: "Kel. Lidah Kulon, Kec. Lakarsantri, Kota Surabaya, Provinsi Jawa Timur",
@@ -538,7 +1134,7 @@ export const lelangProperties: PropertiDilelang[] = [
 - 5 menit dari Graha Unesa
 - 9 menit dari Pakuwon Trade Center
 - 16 menit dari Gerbang Tol Kota Satelit`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=1pwvu3uuPbgXQ-F4j2G8YN9BMnPYX4vWd"),
     getDriveImageUrl("https://drive.google.com/open?id=1h5xXQLxfrcpzXdpqUdG6saXO8LNhCZ4r"),
@@ -550,8 +1146,9 @@ export const lelangProperties: PropertiDilelang[] = [
     getDriveImageUrl("https://drive.google.com/open?id=1DwGVA9jPWPS-PdfYy5UBmfCL2XKLahQZ"),
   ],
   endPrice: 1800000000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-01-21",
+    batasWaktuLelang: "-",
+    jamLelang: "10:00 WIB",
 },
 {
   id: "RLI_ELP_0420", // <-- PT. KARYA BERSAMA SUKSES (Hunian Bergaya Klasik)
@@ -665,7 +1262,7 @@ export const lelangProperties: PropertiDilelang[] = [
 },
 {
   id: "RLI_ELP_0416", // <-- TRANITA AYU MANDASARI (Kios Tiga Lantai Strategis)
-  title: "SEGERA LELANG KIOS TIGA LANTAI STRATEGIS",
+  title: "AGUNAN LELANG KIOS TIGA LANTAI STRATEGIS",
   isHidden: true,
   type: "Ruko",
   location: "Jalan Jetis Kulon I No. 2, Kel. Wonokromo, Kec. Wonokromo, Kota Surabaya",
@@ -680,19 +1277,20 @@ export const lelangProperties: PropertiDilelang[] = [
 - 4 menit dari RS Islam Surabaya
 - 6 menit dari Universitas Negeri Surabaya
 - 9 menit dari Jatim Expo Surabaya`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=1WKEzh779THwiV-chbHAlmFWLFwG-5evH"),
     getDriveImageUrl("https://drive.google.com/open?id=1HIcCxeizqtCbCds-c8xTPTe4-JvFDEn_"),
     getDriveImageUrl("https://drive.google.com/open?id=1U3_RMr_AWC-cp5mnlwyxL34fNWMNvMlT"),
   ],
   endPrice: 1050000000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-01-13",
+    batasWaktuLelang: "-",
+    jamLelang: "09:20 WIB",
 },
 {
   id: "RLI_ELP_0415", // <-- PT. WIDYA SHINTA ABADI (Tanah Kosong)
-  title: "SEGERA LELANG TANAH KOSONG",
+  title: "AGUNAN LELANG TANAH KOSONG",
   isHidden: true,
   type: "Tanah",
   location: "Jl. Raya Magetan - Maospati KM 3, Desa Purwosari, Kec. Magetan, Kab. Magetan",
@@ -707,15 +1305,16 @@ export const lelangProperties: PropertiDilelang[] = [
 - 7 menit dari Terminal Magetan
 - 8 menit dari Alun-Alun Kab. Magetan
 - 37 menit dari Telaga Sarangan`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=14Up16gDi_cxmQd-WG--ARzriH8FIlL-H"),
     getDriveImageUrl("https://drive.google.com/open?id=1ZNn6evR2Ez1W0eVOrNFFJAay5J-K7p_d"),
     getDriveImageUrl("https://drive.google.com/open?id=1YBT9CVSVCYBYkDAXtsyJS5y6yuEVF8EuC"),
   ],
   endPrice: 792000000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-01-20",
+    batasWaktuLelang: "-",
+    jamLelang: "10:25 WIB",
 },
 {
   id: "RLI_ELP_0414", // <-- PT. INOVASI EKOLOGI INTERNASIONAL (Tanah Kosong)
@@ -773,7 +1372,7 @@ export const lelangProperties: PropertiDilelang[] = [
 },
 {
   id: "RLI_ELP_0412", // <-- PT. BKP MITRA SINERGI (Rumah Gaya Klasik)
-  title: "SEGERA LELANG RUMAH GAYA KLASIK",
+  title: "AGUNAN LELANG RUMAH GAYA KLASIK",
   isHidden: true,
   type: "Rumah",
   location: "Perum Pamulang Permai I Jalan Permai Raya VII Blok BX 8 No.7, Kel. Pamulang Barat, Kec. Pamulang, Kota Tangerang Selatan, Prov. Banten",
@@ -788,19 +1387,20 @@ export const lelangProperties: PropertiDilelang[] = [
 - 5 menit dari Pamulang Square
 - 13 menit dari Gerbang Tol Pamulang
 - 18 menit dari Sekolah Insan Cendekia Madani`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=1ARAxYHxYFB5_tsjtjsEI9ZuHDBBQimlR"),
     getDriveImageUrl("https://drive.google.com/open?id=1KLALrkpN70oXZVQ0dvko1jstfcnsWrZr"),
     getDriveImageUrl("https://drive.google.com/open?id=1oBWIw9Vyye3yYlPzbUOYrpln-aEkD3NW"),
   ],
   endPrice: 675000000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-02-03",
+    batasWaktuLelang: "-",
+    jamLelang: "09:30 WIB",
 },
 {
   id: "RLI_ELP_0411", // <-- PT. BKP MITRA SINERGI (Hunian Minimalis)
-  title: "SEGERA LELANG HUNIAN MINIMALIS",
+  title: "AGUNAN LELANG HUNIAN MINIMALIS",
   isHidden: true,
   type: "Rumah",
   location: "Perum. Pinang Indah, Jl. Berlian A.102 No. 19-20, Kel. Sudimara Pinang (dh. Kel. Pinang), Kec. Pinang (dh. Kec. Cipondoh), Kota Tangerang",
@@ -815,15 +1415,16 @@ export const lelangProperties: PropertiDilelang[] = [
 - 6 menit dari Gerbang Tol Kunciran 2
 - 13 menit dari IKEA Alam Sutera
 - 16 menit dari Living World Alam Sutera`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=10ebIxFZ9BzRY0S8BOpSves0pBYiGnt6m"),
     getDriveImageUrl("https://drive.google.com/open?id=1rvcPX_2E3r3UJ24bkmE6ZLge3Le2_dtZ"),
     getDriveImageUrl("https://drive.google.com/open?id=1xSqP-Yfl9fSB4hEn9hyJStSHXhTkZc3C"),
   ],
   endPrice: 547000000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-02-03",
+    batasWaktuLelang: "-",
+    jamLelang: "09:30 WIB",
 },
 {
   id: "RLI_ELP_0410", // <-- KHARIS BUDIYANTO
@@ -1323,7 +1924,7 @@ export const lelangProperties: PropertiDilelang[] = [
 },
 {
   id: "RLI_ELP_0391", // <-- AULIA AKBAR
-  title: "SEGERA LELANG RUMAH TINGGAL",
+  title: "AGUNAN LELANG RUMAH TINGGAL",
   isHidden: true,
   type: "Rumah",
   location: "Perumahan Pancoran Mas Blok E-12A, Desa Pancoran, Kec. Bondowoso, Kab. Bondowoso",
@@ -1338,15 +1939,16 @@ export const lelangProperties: PropertiDilelang[] = [
 - 5 menit dari Polsek Grujugan
 - 11 menit dari RSU Bondowoso
 - 17 menit dari Universitas Jember (Kampus Bondowoso)`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=1xKSqqwvYagzw-Ws-G0zXZNvFsaNu49Y3"),
     getDriveImageUrl("https://drive.google.com/open?id=17Nfje7Y4m9zTvPDZWpFlFy6dqQS4Pckc"),
     getDriveImageUrl("https://drive.google.com/open?id=1voD2KKhZhAz2Gn6lG4qopPsfH4dX1c2z"),
   ],
   endPrice: 110000000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-01-14",
+    batasWaktuLelang: "-",
+    jamLelang: "09:30 WIB",
 },
 {
   id: "RLI_ELP_0390", // <-- AGUS SUBAGYO
@@ -1656,7 +2258,7 @@ export const lelangProperties: PropertiDilelang[] = [
 },
 {
   id: "RLI_ELP_0380", // <-- BENY (Hunian Modern Pusat Kota)
-  title: "SEGERA LELANG HUNIAN MODERN PUSAT KOTA",
+  title: "AGUNAN LELANG HUNIAN MODERN PUSAT KOTA",
   isHidden: true,
   type: "Rumah",
   location: "Perum Bumi Asri, Jalan Angsana V Blok H No. 123, Kel. Kedamaian, Kec. Kedamaian (dh. Tanjung Karang Timur), Kota Bandar Lampung",
@@ -1671,7 +2273,7 @@ export const lelangProperties: PropertiDilelang[] = [
 - 9 menit dari RS Graha Husada
 - 11 menit dari Stadion Pahoman
 - 15 menit dari Mall Kartini`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=15yjYt5BI9BZIcjhT0yBDUs6a87UC1z7c"),
     getDriveImageUrl("https://drive.google.com/open?id=1a-PJnarvMXYAgyhru62-qXfJ4scx5bI4"),
@@ -1680,12 +2282,13 @@ export const lelangProperties: PropertiDilelang[] = [
     getDriveImageUrl("https://drive.google.com/open?id=13nw8IJAtIT-zfGPtYHcJfAz0W8-c-Z-a"),
   ],
   endPrice: 1533000000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-01-20",
+    batasWaktuLelang: "-",
+    jamLelang: "10:00 WIB",
 },
 {
   id: "RLI_ELP_0379", // <-- FIRLY DWI HANDIKA
-  title: "SEGERA LELANG RUMAH CLUSTER",
+  title: "AGUNAN LELANG RUMAH CLUSTER",
   isHidden: true,
   type: "Rumah",
   location: "Perumahan Aryana Karawaci Cluster Flora Aryana Blok E2 No. 31, Kel. Sukabakti, Kec. Curug, Kab. Tangerang",
@@ -1700,15 +2303,16 @@ export const lelangProperties: PropertiDilelang[] = [
 - 8 menit dari Rumah Sakit Keluarga Kita
 - 19 menit dari Gerbang Tol Bitung 1
 - 25 menit dari Mal Ciputra Tangerang`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=16CgBN4sw8uBNYtFagYnuMA6lzzLNyCa5"),
     getDriveImageUrl("https://drive.google.com/open?id=1qcfWLoszf-RbWCE39gUTzNjGRboRgV0X"),
     getDriveImageUrl("https://drive.google.com/open?id=1NtV4vKbaXSj-BHDYY8CC35dfvMSofZM8"),
   ],
   endPrice: 837020000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-02-03",
+    batasWaktuLelang: "-",
+    jamLelang: "09:10 WIB",
 },
 {
   id: "RLI_ELP_0378", // <-- RIZKI AJI NUGROHO
@@ -1912,7 +2516,7 @@ export const lelangProperties: PropertiDilelang[] = [
 },
 {
   id: "RLI_ELP_0371", // <-- KUSNAEFI
-  title: "SEGERA LELANG RUMAH MURAH",
+  title: "AGUNAN LELANG RUMAH MURAH",
   isHidden: true,
   type: "Rumah",
   location: "Perumahan Panorama Bali Residence Blok F-13 No. 42, Desa Putat Nutug, Kec. Ciseeng, Kab. Bogor",
@@ -1927,7 +2531,7 @@ export const lelangProperties: PropertiDilelang[] = [
 - 11 menit dari Pasar Nyungcung
 - 11 menit dari Batoo Farm Adventure
 - 23 menit dari Terminal Parung`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=1wXBUvBYABu0_aWUtFj3Oq2ttDwAVvLsh"),
     getDriveImageUrl("https://drive.google.com/open?id=1_CWAT-Hz5-Ljsuec6VqyN9PonOPS4fLs"),
@@ -1935,8 +2539,9 @@ export const lelangProperties: PropertiDilelang[] = [
     getDriveImageUrl("https://drive.google.com/open?id=1cqmANlGb75XyzGEFV81OE47UOpbKsHlS"),
   ],
   endPrice: 298522000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-02-01",
+    batasWaktuLelang: "-",
+    jamLelang: "09:00 WIB",
 },
 {
   id: "RLI_ELP_0370", // <-- PT. KUDA BAJA PERKASA (Tanah Kavling)
@@ -2145,34 +2750,6 @@ export const lelangProperties: PropertiDilelang[] = [
   batasWaktuLelang: "-",
 },
 {
-  id: "RLI_ELP_0362", // <-- CV. MASTARMAN JAYA
-  title: "AGUNAN LELANG RUMAH & TEMPAT USAHA STRATEGIS",
-  isHidden: true,
-  type: "Rumah",
-  location: "Jl. Sidosermo II No. 325, Kel. Sidosermo, Kec. Wonocolo, Kota Surabaya, Provinsi Jawa Timur",
-  provinsi: "Jawa Timur",
-  kota: "Surabaya",
-  landArea: 600,
-  buildingArea: 809,
-  certificateType: "SHM",
-  description:
-  `- 1 menit dari Aston Inn Jemursari
-- 2 menit dari Plasa Marina
-- 5 menit dari Puskesmas Sidosermo
-- 6 menit dari SMAN 16 Surabaya
-- 9 menit dari Jatim Expo Surabaya`,
-  status: "Lelang Aktif",
-  image: [
-    getDriveImageUrl("https://drive.google.com/open?id=1cZ9LdYZ4QwJzL9E12saptaMLotN2my2J"),
-    getDriveImageUrl("https://drive.google.com/open?id=19zMKiY3yzMoW7_eiuftEs0CaUMo5up4X"),
-    getDriveImageUrl("https://drive.google.com/open?id=1fP2Bz6DI9-bqAw7tVbZ_FLgEaToEMeSW"),
-  ],
-  endPrice: 3510000000,
-    tanggalLelang: "2026-12-14",
-    batasWaktuLelang: "-",
-    jamLelang: "10:30 WIB",
-},
-{
   id: "RLI_ELP_0361", // <-- MUHAMAD NASRUL
   title: "SEGERA LELANG HUNIAN NYAMAN DI PERUMAHAN STRATEGIS",
   isHidden: true,
@@ -2351,7 +2928,7 @@ export const lelangProperties: PropertiDilelang[] = [
 },
 {
   id: "RLI_ELP_0355", // <-- PT. SAMBA ARNAVAT
-  title: "SEGERA LELANG HUNIAN CLUSTER",
+  title: "AGUNAN LELANG HUNIAN CLUSTER",
   isHidden: true,
   type: "Rumah",
   location: "Town House South Terrace Blok C, Jl. Sapardan Kelurahan Pisangan, Kecamatan Ciputat Timur, Kota Tangerang Selatan, Provinsi Banten",
@@ -2366,50 +2943,18 @@ export const lelangProperties: PropertiDilelang[] = [
 - 11 menit dari Cinere Mall
 - 13 menit dari Stasiun MRT Lebak Bulus
 - 20 menit dari Gerbang Tol Brigif 1`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=1Jc-sMvpsD2Ojhiz9YqOuK_2ter6wJKPd"),
     getDriveImageUrl("https://drive.google.com/open?id=1U50R6evjG0FAKaOn_Oezv4RFlO3VWRY7"),
     getDriveImageUrl("https://drive.google.com/open?id=1-k5Es8Uo42OWNNrhCkEMLetMSfR5aV8b"),
   ],
   endPrice: 825000000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-01-14",
+    batasWaktuLelang: "-",
+    jamLelang: "10:00 WIB",
 },
-{
-  id: "RLI_ELP_0354", // <-- CV. IGHNA JAYA MANDIRI (Rumah 2 Lantai)
-  title: "AGUNAN LELANG RUMAH 2 LANTAI",
-  isHidden: true,
-  type: "Rumah",
-  location: "Perum Mojobaru Blok AF No. 10, Desa Canggu, Kecamatan Jetis, Kabupaten Mojokerto, Provinsi Jawa Timur",
-  provinsi: "Jawa Timur",
-  kota: "Mojokerto",
-  landArea: 105,
-  buildingArea: 150,
-  certificateType: "SHM",
-  description:
-  `- 2 menit dari Lapangan Canggu
-- 5 menit dari Gerbang Tol Penompo
-- 6 menit dari Pasar Desa Jetis
-- 7 menit dari Rumah Sakit Citra Medika
-- 7 menit dari Taman Sidorejo Surya`,
-  status: "Lelang Aktif",
-  image: [
-    getDriveImageUrl("https://drive.google.com/open?id=1u1rwZA4fGFffeu9R6hOVXjkmrgM5Lw76"),
-    getDriveImageUrl("https://drive.google.com/open?id=1o5Z4D6wm6DYPr5KhOXQxjyW1sV0qT07y"),
-    getDriveImageUrl("https://drive.google.com/open?id=1tooIBSvjKuvNfnFTpjdzabJbPVKOKGcJ"),
-    getDriveImageUrl("https://drive.google.com/open?id=1_I1395PhLoSCgrCP37fUUysjSqyPsOeG"),
-    getDriveImageUrl("https://drive.google.com/open?id=13O-jd9jBWB0mDE93_8QecJBqDMgUqJPH"),
-    getDriveImageUrl("https://drive.google.com/open?id=1Iw882eVJA6oUqbxsSksb7os5QzV8ixCw"),
-    getDriveImageUrl("https://drive.google.com/open?id=18x-LUf7ogEq3xdOf4IQCmXwH-dfufJtN"),
-    getDriveImageUrl("https://drive.google.com/open?id=1xUnXraBrVXDPJV6S8ac2vo6Sc-sTeh79"),
-    getDriveImageUrl("https://drive.google.com/open?id=1ebP7crnaRhCK7GfCOriYh_TstISbEwau"),
-    getDriveImageUrl("https://drive.google.com/open?id=19fp0t6ec5A3vjmcs28LD3dj5w-YE7kOY"),
-  ],
-  endPrice: 816400000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
-},
+
 {
   id: "RLI_ELP_0353", // <-- MOCHAMAD YUSUF
   title: "AGUNAN LELANG RUMAH TINGGAL 1 LANTAI",
@@ -2442,7 +2987,7 @@ export const lelangProperties: PropertiDilelang[] = [
 },
 {
   id: "RLI_ELP_0352", // <-- ADRIAN VITO
-  title: "SEGERA LELANG RUMAH CLUSTER",
+  title: "AGUNAN LELANG RUMAH CLUSTER",
   isHidden: true,
   type: "Rumah",
   location: "Cluster De Residence Blok SA17.5 No. 45, Kel. Setiaasih, Kec. Tarumajaya Kab. Bekasi, Prov. Jawa Barat",
@@ -2457,7 +3002,7 @@ export const lelangProperties: PropertiDilelang[] = [
 - 13 menit dari Grand Lucky Harapan Indah
 - 14 menit dari Universitas Esa Unggul Bekasi
 - 20 menit dari Mall Grand Cakung`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=1S4EwoF3tq_fXsCQ73xbMCrOeUKUul70g"),
     getDriveImageUrl("https://drive.google.com/open?id=1I591oBiazSdjkNt9G8zvdP_QSmsLf6O5"),
@@ -2468,8 +3013,9 @@ export const lelangProperties: PropertiDilelang[] = [
     getDriveImageUrl("https://drive.google.com/open?id=177Yu4t5YgtCw1L3Na1cGQDG49zCKXESk"),
   ],
   endPrice: 670320000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-01-19",
+    batasWaktuLelang: "-",
+    jamLelang: "09:30 WIB",
 },
 {
   id: "RLI_ELP_0350", // <-- LILI SETIAWAN
@@ -2539,7 +3085,7 @@ export const lelangProperties: PropertiDilelang[] = [
 },
 {
   id: "RLI_ELP_0348", // <-- DICKY MAHENDRA
-  title: "SEGERA LELANG UNIT APARTEMEN",
+  title: "AGUNAN LELANG UNIT APARTEMEN",
   isHidden: true,
   type: "Apartemen",
   location: "Apartemen Bogor Icon North Pool Type Studio Lantai 15 No. B1531, Kel. Cibadak, Kec. Tanah Sareal, Kota Bogor, Provinsi Jawa Barat",
@@ -2554,7 +3100,7 @@ export const lelangProperties: PropertiDilelang[] = [
 - 13 menit dari Taman Air Mancur
 - 17 menit dari Sekolah Vokasi IPB
 - 19 menit dari Gerbang Tol Bogor 1`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=1Xk9lT3QLW7ecoWzW_JNj8-1pCItW1eUI"),
     getDriveImageUrl("https://drive.google.com/open?id=1w3ZPXJ2ceGGs-QoT5qopkTEqPNA_dxNI"),
@@ -2567,8 +3113,9 @@ export const lelangProperties: PropertiDilelang[] = [
     getDriveImageUrl("https://drive.google.com/open?id=1sw7EWhk-pM_iMo1-PLdF80gFs5q780QV"),
   ],
   endPrice: 425548000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-01-19",
+    batasWaktuLelang: "-",
+    jamLelang: "10:25 WIB",
 },
 {
   id: "RLI_ELP_0347", // <-- HABIB NASIRUDIN (Rumah & Tempat Usaha)
@@ -2649,34 +3196,6 @@ export const lelangProperties: PropertiDilelang[] = [
     getDriveImageUrl("https://drive.google.com/open?id=1rDlwgNwbcBRyazBSYfXPgVv4F__-lpfP"),
   ],
   endPrice: 320100000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
-},
-{
-  id: "RLI_ELP_0344", // <-- CV. IGHNA JAYA MANDIRI (Rumah Tinggal Minimalis)
-  title: "AGUNAN LELANG RUMAH TINGGAL MINIMALIS",
-  isHidden: true,
-  type: "Rumah",
-  location: "Perum Mojobaru Blok AA No. 20, Desa Canggu, Kecamatan Jetis, Kabupaten Mojokerto, Provinsi Jawa Timur",
-  provinsi: "Jawa Timur",
-  kota: "Mojokerto",
-  landArea: 105,
-  buildingArea: 69,
-  certificateType: "SHM",
-  description:
-  `- 2 menit dari Lapangan Canggu
-- 5 menit dari Gerbang Tol Penompo
-- 6 menit dari Pasar Desa Jetis
-- 7 menit dari Rumah Sakit Citra Medika
-- 7 menit dari Taman Sidorejo Surya`,
-  status: "Lelang Aktif",
-  image: [
-    getDriveImageUrl("https://drive.google.com/open?id=1a2dwESLy71ucB7ZIdnw95k7wOsOU9lvR"),
-    getDriveImageUrl("https://drive.google.com/open?id=1MtXlmb4CYY-CpHN4ayY124l2w-opdsEW"),
-    getDriveImageUrl("https://drive.google.com/open?id=1vAov9Z1nDn0ogfT5MJe6NNPnekSWtNvS"),
-    getDriveImageUrl("https://drive.google.com/open?id=1Qp0HigkLWk67JEmXAlZBVRpWpQ3xActl"),
-  ],
-  endPrice: 267400000,
   tanggalLelang: "-",
   batasWaktuLelang: "-",
 },
@@ -2893,7 +3412,7 @@ export const lelangProperties: PropertiDilelang[] = [
     getDriveImageUrl("https://drive.google.com/open?id=1mcvbO-wzfZESavVD2_S6tQvTTuuoCESg"),
   ],
   endPrice: 6232745000,
-  tanggalLelang: "2026-12-08",
+  tanggalLelang: "2027-01-19",
   batasWaktuLelang: "-",
   jamLelang: "10:15 WIB",
 },
@@ -3012,7 +3531,7 @@ export const lelangProperties: PropertiDilelang[] = [
     getDriveImageUrl("https://drive.google.com/open?id=1hfW0yWVDs1CBj2Pj6i7-aZpejlDRFXYV"),
     getDriveImageUrl("https://drive.google.com/open?id=1wUmph2GJQuNd6D1ealQ1obnQYfpJNwnn"),
   ],
-  endPrice: 2208000000,
+  endPrice: 2065000000,
   tanggalLelang: "-",
   batasWaktuLelang: "-",
 },
@@ -3649,7 +4168,7 @@ Tersedia Listrik Kapasitas 345 KVA dan Air Sumur Artesis`,
     getDriveImageUrl("https://drive.google.com/open?id=155xSV0geR8Ex8rIUdIsgbGPfe_Sj-xgy"),
     getDriveImageUrl("https://drive.google.com/open?id=1GNOPsNqoNAyFTfgcnFFPenj9JEJz7UD6"),
   ],
-  endPrice: 5983060000,
+  endPrice: 4188142000,
   tanggalLelang: "2026-12-03",
   batasWaktuLelang: "-",
   jamLelang: "10:00 WIB",
@@ -4129,7 +4648,7 @@ Tersedia Listrik Kapasitas 345 KVA dan Air Sumur Artesis`,
 },
 {
   id: "RLI_ELP_0291", // <-- PT. BANGUN MITRA SEJAHTERA (Restoran & Pemancingan)
-  title: "SEGERA LELANG RESTORAN & PEMANCINGAN",
+  title: "AGUNAN LELANG RESTORAN & PEMANCINGAN",
   isHidden: true,
   type: "Komersial",
   location: "Jl. Raya Serang-Cilegon, RT.001/001, Desa Serdang, Kec. Kramatwatu, Kab. Serang, Prov. Banten",
@@ -4144,7 +4663,7 @@ Tersedia Listrik Kapasitas 345 KVA dan Air Sumur Artesis`,
 - 7 menit dari PCI Cilegon
 - 8 menit dari Terminal Seruni Cilegon
 - 8 menit dari Gerbang Tol Cilegon Timur`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=1-K36BWcOXtXHTmwJcMg8iQ5F6nQePEST"),
     getDriveImageUrl("https://drive.google.com/open?id=1hGA6R4EdkgkEeOB-VMlLCdROnvZGtuoH"),
@@ -4158,8 +4677,9 @@ Tersedia Listrik Kapasitas 345 KVA dan Air Sumur Artesis`,
     getDriveImageUrl("https://drive.google.com/open?id=1i9j13uwxNRn_BDPnmUBGoYCCu6PjiYyB"),
   ],
   endPrice: 13950000000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-01-21",
+    batasWaktuLelang: "-",
+    jamLelang: "10:00 WIB",
 },
 {
   id: "RLI_ELP_0290", // <-- PT. ALAM PRATAMA MANDIRI (Tanah Pekarangan)
@@ -4545,7 +5065,7 @@ Tersedia Listrik Kapasitas 345 KVA dan Air Sumur Artesis`,
 },
 {
   id: "RLI_ELP_0269", // <-- PT. BANGUN MITRA SEJAHTERA (Dua Bidang Tanah Kosong)
-  title: "SEGERA LELANG DUA BIDANG TANAH KOSONG",
+  title: "AGUNAN LELANG DUA BIDANG TANAH KOSONG",
   isHidden: true,
   type: "Tanah",
   location: "Jl. Perjuangan II RT. 001 RW. 05, Kel. Drangong, Kec. Taktakan, Kota Serang, Provinsi Banten",
@@ -4560,7 +5080,7 @@ Tersedia Listrik Kapasitas 345 KVA dan Air Sumur Artesis`,
 - 6 menit dari Perumahan Taman Alam Lestari
 - 6 menit dari Exit Tol Serang Barat
 - 9 menit dari RS Kurnia`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=123chOU5eaZ59R5hzXpd2x4Wb3-M35HeG"),
     getDriveImageUrl("https://drive.google.com/open?id=1pS6DLJolQn99_rkuwCJUHiRHKZy96lIj"),
@@ -4571,12 +5091,13 @@ Tersedia Listrik Kapasitas 345 KVA dan Air Sumur Artesis`,
     getDriveImageUrl("https://drive.google.com/open?id=1pBuaL0l-2gZy2UN3yWwy8FCEBpR0wbp_"),
   ],
   endPrice: 401000000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-01-21",
+    batasWaktuLelang: "-",
+    jamLelang: "10:00 WIB",
 },
 {
   id: "RLI_ELP_0268", // <-- PT. BANGUN MITRA SEJAHTERA (Bangunan Rumah Tinggal)
-  title: "SEGERA LELANG BANGUNAN RUMAH TINGGAL",
+  title: "AGUNAN LELANG BANGUNAN RUMAH TINGGAL",
   isHidden: true,
   type: "Rumah",
   location: "Jl. Sunan Kudus I Gang KH. Tohir I, Kel. Samangraya, Kec. Citangkil, Kota Cilegon, Provinsi Banten",
@@ -4591,7 +5112,7 @@ Tersedia Listrik Kapasitas 345 KVA dan Air Sumur Artesis`,
 - 5 menit dari Stasiun Krenceng
 - 11 menit dari Transmart Cilegon
 - 13 menit dari Kawasan Krakatau Industrial Estate`,
-  status: "Lelang Segera",
+  status: "Lelang Aktif",
   image: [
     getDriveImageUrl("https://drive.google.com/open?id=1y1hrSlmKLdpYTW4JgEcZre9DD4FKPnrr"),
     getDriveImageUrl("https://drive.google.com/open?id=186zZyq4jF6NmwRIaH9x2WJ0gv3Sg2cBk"),
@@ -4602,8 +5123,9 @@ Tersedia Listrik Kapasitas 345 KVA dan Air Sumur Artesis`,
     getDriveImageUrl("https://drive.google.com/open?id=1guxUfbdoInnjEe1CxSbox4896Geaad7j"),
   ],
   endPrice: 158000000,
-  tanggalLelang: "-",
-  batasWaktuLelang: "-",
+    tanggalLelang: "2027-01-21",
+    batasWaktuLelang: "-",
+    jamLelang: "10:00 WIB",
 },
 {
   id: "RLI_ELP_0267", // <-- KRISNO CAHYADI
@@ -4661,10 +5183,10 @@ Tersedia Listrik Kapasitas 345 KVA dan Air Sumur Artesis`,
     getDriveImageUrl("https://drive.google.com/open?id=1XpsIFOav7vnPl2vAEGtUv2nzuu3yAe8m"),
     getDriveImageUrl("https://drive.google.com/open?id=1CUG0gj-ThQnPPUWRbJsGfaNBgTgH6MEf"),
   ],
-  endPrice: 134558000000,
-    tanggalLelang: "2026-11-24",
+  endPrice: 102481000000,
+    tanggalLelang: "2026-12-29",
     batasWaktuLelang: "-",
-    jamLelang: "14:35 WIB",
+    jamLelang: "13:35 WIB",
 },
 {
   id: "RLI_ELP_0264", // <-- PT. ATRIA MULTI ENERGI
@@ -5004,39 +5526,6 @@ Terdiri dari Bangunan Pabrik, Kantor, Kantin dan Pos Jaga, Mess dan Masjid, Ruan
       jamLelang: "14:00 WIB",
 },
 {
-  id: "RLI_ELP_0252", // <-- CV. BUNGA MAS ABADI
-  title: "AGUNAN LELANG GUDANG PRODUKSI, MESS & WORKSHOP",
-  isHidden: true,
-  type: "Gudang",
-  location: "Jalan KH Ahmad Dahlan No. 18 Kelurahan Petir, Kecamatan Cipondoh, Kota Tangerang, Provinsi Banten",
-  provinsi: "Banten",
-  kota: "Tangerang",
-  landArea: 2574,
-  buildingArea: 1211,
-  certificateType: "SHM",
-  description:
-  `- 9 menit ke Gerbang Tol Karang Tengah Barat 2
-- 10 menit ke Pertamina Petrol 31.116.02
-- 10 menit ke GrandLucky - Green Lake City
-- 13 menit ke Puri Indah Mall
-- 14 menit ke Rumah Sakit Pondok Indah`,
-  status: "Lelang Aktif",
-  image: [
-        getDriveImageUrl("https://drive.google.com/open?id=1tWMWu7ZegHnpvSzuBDGEzpK_Fbns9SiC"),
-    getDriveImageUrl("https://drive.google.com/open?id=1tPLu_0k9AnZzGwpWQOcr81TpMG7lD1d3"),
-    getDriveImageUrl("https://drive.google.com/open?id=1DFs2aNc8d-E1ReNfXGqEVANAaJyGTO_T"),
-    getDriveImageUrl("https://drive.google.com/open?id=1GhP5zP4kRI-uiWWqag7I3JAmbToxkJSC"),
-    getDriveImageUrl("https://drive.google.com/open?id=1KU5sOAoIXD0TBSS_2dqhUwG2BwuLpakL"),
-    getDriveImageUrl("https://drive.google.com/open?id=19hThwy9Xt_4TsbeKnYP8WCQ-AmpCnn2S"),
-    getDriveImageUrl("https://drive.google.com/open?id=1Xkd7BfYJsEy05j4P_QCRR8V1fLFA2kLO"),
-    getDriveImageUrl("https://drive.google.com/open?id=1eJx__rbJ_uGqZngxn1yhL79PLODSJG7X"),
-  ],
-  endPrice: 8547000000,
-  tanggalLelang: "2026-12-15",
-  batasWaktuLelang: "-",
-      jamLelang: "10:00 WIB",
-},
-{
   id: "RLI_ELP_0251", // <-- RUDY HERMANSYAH
   title: "AGUNAN LELANG HUNIAN NYAMAN 1 LANTAI",
   isHidden: true,
@@ -5159,9 +5648,9 @@ Kapasitas Bangunan: 5 Lantai, 1 Basement, 327 Kamar. Proses Pembangunan 93,67%.`
     getDriveImageUrl("https://drive.google.com/open?id=1PUNcskZ9Haz-xjgnQYjHJBww-Xyd4yTV"),
   ],
   endPrice: 180000000000,
-    tanggalLelang: "2026-11-26",
+    tanggalLelang: "2026-12-21",
     batasWaktuLelang: "-",
-    jamLelang: "10:30 WIB",
+    jamLelang: "10:00 WIB",
 },
 {
   id: "RLI_ELP_0247", // <-- MATRA MANDIRI PRIMA
@@ -5325,7 +5814,7 @@ Aset menghadap ke utara. Aset memiliki listrik dan kombinasi air PDAM dan air su
     getDriveImageUrl("https://drive.google.com/open?id=1vwIL8CsQae3a-g3Xca71mFBVol3_qhE2"),
   ],
   endPrice: 3115000000,
-    tanggalLelang: "2026-12-09",
+    tanggalLelang: "2026-12-30",
     batasWaktuLelang: "-",
     jamLelang: "10:00 WIB",
 },
@@ -5895,7 +6384,7 @@ Tersedia Air PDAM dan Listrik 164.000 VA`,
     getDriveImageUrl("https://drive.google.com/open?id=1pyP3HufGuJ3c4_q-fy7kbwmL69nu2l23"),
   ],
   endPrice: 365000000,
-    tanggalLelang: "2026-11-26",
+    tanggalLelang: "2026-12-23",
     batasWaktuLelang: "-",
     jamLelang: "10:00 WIB",
 },
@@ -5979,9 +6468,9 @@ Tersedia Air PDAM dan Listrik 164.000 VA`,
     getDriveImageUrl("https://drive.google.com/open?id=1NJ7cR_nmec4CqZZm9KvhkN6hn25mz2C1"),
   ],
   endPrice: 6700000000,
-    tanggalLelang: "2026-11-17",
+    tanggalLelang: "2026-12-29",
     batasWaktuLelang: "-",
-    jamLelang: "11:00 WIB",
+    jamLelang: "10:00 WIB",
 },
 {
   id: "RLI_ELP_0219", // <-- PT. SAMALINDO
@@ -6008,9 +6497,9 @@ Tersedia Air PDAM dan Listrik 164.000 VA`,
     getDriveImageUrl("https://drive.google.com/open?id=1-z9wr_igdgbLwyeVkEj8WlzNFgfQjW4Q"),
   ],
   endPrice: 2094150000,
-  tanggalLelang: "2027-12-17",
+  tanggalLelang: "2027-01-12",
   batasWaktuLelang: "-",
-      jamLelang: "11:30 WIB",
+      jamLelang: "14:20 WIB",
 },
 {
   id: "RLI_ELP_0218", // <-- YUNI ANI
@@ -6124,7 +6613,7 @@ Tersedia Air PDAM dan Listrik 164.000 VA`,
     getDriveImageUrl("https://drive.google.com/open?id=19NEqhp2hM2Zf9KqM9Gs81LGZIG8Ouj18"),
     getDriveImageUrl("https://drive.google.com/open?id=1flqFcW9FSxErKGod4EsWN627DWLZSVv5"),
   ],
-  endPrice: 26000000000,
+  endPrice: 24585000000,
     tanggalLelang: "2026-11-19",
     batasWaktuLelang: "-",
     jamLelang: "14:50 WIB",
@@ -6154,10 +6643,10 @@ Tersedia Air PDAM dan Listrik 164.000 VA`,
     getDriveImageUrl("https://drive.google.com/open?id=1bjXdElwUFit_GIUWiyYXsB0ZUBcdyd6H"),
     getDriveImageUrl("https://drive.google.com/open?id=1O3o5-RGxpPk-jjccPcwUiZo5cUY_iwA0"),
   ],
-  endPrice: 6150000000,
-    tanggalLelang: "2026-09-24",
+  endPrice: 5800000000,
+    tanggalLelang: "2026-12-16",
     batasWaktuLelang: "-",
-    jamLelang: "14:35 WIB",
+    jamLelang: "14:20 WIB",
 },
 {
   id: "RLI_ELP_0212", // <-- KARYONO
@@ -6271,7 +6760,7 @@ Tersedia Air PDAM dan Listrik 164.000 VA`,
     getDriveImageUrl("https://drive.google.com/open?id=1Yz2k0oPklEmn1GGqWJd1tdzBjAWtzwjs"),
     getDriveImageUrl("https://drive.google.com/open?id=13gV7Hs8XoWYAVznulq8PYWw-8HWQQedl"),
   ],
-  endPrice: 6500000000,
+  endPrice: 5443450000,
   tanggalLelang: "2026-11-10",
   batasWaktuLelang: "-",
       jamLelang: "10:30 WIB",
@@ -6602,7 +7091,7 @@ Tersedia Air PDAM dan Listrik 164.000 VA`,
     getDriveImageUrl("https://drive.google.com/open?id=1d7J1Zj93M0EQjXyjks5zQmFOE_xasE1m"),
     getDriveImageUrl("https://drive.google.com/open?id=1Ea7m0uN7aZVfbV9s5JOFSMcsnF02OFg7"),
   ],
-  endPrice: 19500000000,
+  endPrice: 13612930800,
     tanggalLelang: "2026-07-28",
     batasWaktuLelang: "-",
     jamLelang: "09:30 WIB",
@@ -6870,34 +7359,6 @@ Tersedia Air PDAM dan Listrik 164.000 VA`,
   endPrice: 1493190000,
   tanggalLelang: "-",
   batasWaktuLelang: "-",
-},
-  {
-  id: "RLI_ELP_0183", // <-- RISKHA AULIA
-  title: "AGUNAN LELANG TOKO",
-  isHidden: true,
-  type: "Ruko",
-  location: "Jalan Pahlawan No. 23, Desa Gapurosukolilo, Kec. Gresik, Kab. Gresik, Prov. Jawa Timur",
-  provinsi: "Jawa Timur",
-  kota: "Gresik",
-  landArea: 58,
-  buildingArea: 116,
-  certificateType: "SHM",
-  description:
-  `- 1 menit dari Alun-Alun Gresik
-- 4 menit dari SMAN 1 Gresik
-- 7 menit dari RS Semen Gresik
-- 7 menit dari Univ. Internasional Semen Indonesia
-- 14 menit dari Gressmall`,
-  status: "Lelang Aktif",
-  image: [
-    getDriveImageUrl("https://drive.google.com/open?id=10nts_4BNuDI0MCKxi-NUU628M6AUfOB1"),
-    getDriveImageUrl("https://drive.google.com/open?id=1fnBWT5N7kq-PXdyKiPRmy2kEpU5j_ov-"),
-    getDriveImageUrl("https://drive.google.com/open?id=1SdyqpJtSGnoyIrj4qVH099tXa9E-XTAu"),
-  ],
-  endPrice: 487759000,
-    tanggalLelang: "2026-08-12",
-    batasWaktuLelang: "-",
-    jamLelang: "10:30 WIB",
 },
 {
   id: "RLI_ELP_0182", // <-- TITIK INDRAWATI
@@ -7674,7 +8135,7 @@ Tersedia Air PDAM dan Listrik 164.000 VA`,
     getDriveImageUrl("https://drive.google.com/open?id=1fetmeutwhyof3a5fFtZCy9oxh5fmNzVJ")
   ],
   endPrice: 3691400000,
-  tanggalLelang: "2026-11-03",
+  tanggalLelang: "2027-01-12",
   batasWaktuLelang: "-",
       jamLelang: "14:20 WIB",
 },
@@ -8415,38 +8876,6 @@ Tersedia Air PDAM dan Listrik 164.000 VA`,
     endPrice: 27170850000,
     tanggalLelang: "-",
     batasWaktuLelang: "-",
-  },
-    {
-    id: "RLI_ELP_0118", // PT. ERA USAHA JAYA
-    title: "AGUNAN LELANG TANAH KOSONG",
-    isHidden: true,
-    type: "Tanah",
-    location: "Jl. Desa Luwung Blok Karang Endong, Desa Luwung, Kec. Mundu, Kab. Cirebon, Jawa Barat",
-    provinsi: "Jawa Barat",
-    kota: "Cirebon",
-    landArea: 5170,
-    buildingArea: 0,
-    certificateType: "SHM",
-    description:
-    `- 2 menit dari SDN 1 Luwung & SDN 2 Luwung
-- 2 menit dari Puskesmas Mundu
-- 14 menit dari RS Putera Bahagia Siloam Cirebon
-- 14 menit dari Terminal Harjamukti
-- 20 menit dari Stasiun Cirebon`,
-    status: "Lelang Aktif",
-    image: [
-      getDriveImageUrl("https://drive.google.com/open?id=1NaPTqZ-rLDfZTDD_C3SBIOLqxQoFcgde"),
-      getDriveImageUrl("https://drive.google.com/open?id=1G37lV8n83Xl_7KAE12pd9c0Karj9QRuR"),
-      getDriveImageUrl("https://drive.google.com/open?id=1mdC-1NStLyZtcxEVtT-rG4cQcRW8hd-2"),
-      getDriveImageUrl("https://drive.google.com/open?id=1sQ81coQox-z2A7DprjxpccXtWdZjc_Io"),
-      getDriveImageUrl("https://drive.google.com/open?id=1MDjPe4uSL9-1MEmDW5qnBiRWczoxBXy7"),
-      getDriveImageUrl("https://drive.google.com/open?id=1aAvemGd7XFhjPiS26j3REDCidmtI3ZAl"),
-      getDriveImageUrl("https://drive.google.com/open?id=1kvV00JJaHoIoYq565rqtjRRHmcqwVA3")
-    ],
-    endPrice: 506660000,
-    tanggalLelang: "2027-12-17",
-    batasWaktuLelang: "-",
-    jamLelang: "13:00 WIB",
   },
 {
     id: "RLI_ELP_0117", // <-- Handoyo
@@ -9485,7 +9914,7 @@ Tersedia Air PDAM dan Listrik 164.000 VA`,
       getDriveImageUrl("https://drive.google.com/open?id=1Oue4SCKvgJyNhyrhdxQIVxr165z77O32")
     ],
     endPrice: 2225000000,
-    tanggalLelang: "2026-08-12",
+    tanggalLelang: "2027-01-20",
     batasWaktuLelang: "-",
     jamLelang: "09:00 WIB",
   },
@@ -9521,9 +9950,9 @@ Tersedia Air PDAM dan Listrik 164.000 VA`,
       getDriveImageUrl("https://drive.google.com/open?id=18-xasRnbz9623Fd1PFLYc6g9GahOA2ZQ")
     ],
     endPrice: 1932000000,
-    tanggalLelang: "2026-09-16",
+    tanggalLelang: "2027-01-20",
     batasWaktuLelang: "-",
-    jamLelang: "09:50 WIB",
+    jamLelang: "09:30 WIB",
   },
 
   {
